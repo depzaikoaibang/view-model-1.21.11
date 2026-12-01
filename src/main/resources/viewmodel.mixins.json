@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "ru.harimasa.viewmodel.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "MixinHeldItemRenderer",
+    "MixinLivingEntity"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

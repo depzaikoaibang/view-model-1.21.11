@@ -1,0 +1,22 @@
+{
+  "key.categories.viewmodel": "ViewModel",
+  "key.viewmodel.open_gui": "Open ViewModel Config",
+  "screen.viewmodel.title": "ViewModel Settings (1.21.11)",
+  "option.viewmodel.enabled": "Enabled",
+  "option.viewmodel.swing_speed": "Swing Speed (Ticks)",
+  "option.viewmodel.main_x": "Main Hand X",
+  "option.viewmodel.main_y": "Main Hand Y",
+  "option.viewmodel.main_z": "Main Hand Z",
+  "option.viewmodel.main_rx": "Main Rot X",
+  "option.viewmodel.main_ry": "Main Rot Y",
+  "option.viewmodel.main_rz": "Main Rot Z",
+  "option.viewmodel.main_scale": "Main Scale",
+  "option.viewmodel.off_x": "Off Hand X",
+  "option.viewmodel.off_y": "Off Hand Y",
+  "option.viewmodel.off_z": "Off Hand Z",
+  "option.viewmodel.off_rx": "Off Rot X",
+  "option.viewmodel.off_ry": "Off Rot Y",
+  "option.viewmodel.off_rz": "Off Rot Z",
+  "option.viewmodel.off_scale": "Off Scale",
+  "option.viewmodel.reset": "Reset Defaults"
+}
